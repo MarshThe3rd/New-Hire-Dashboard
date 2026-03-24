@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+
+# Data files that may contain PII
+*.csv
+*.xlsx
+*.xls
+*.sqlite
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
