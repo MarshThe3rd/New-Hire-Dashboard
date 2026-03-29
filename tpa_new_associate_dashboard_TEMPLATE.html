@@ -1,0 +1,500 @@
+<!DOCTYPE html><html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>New Associate Performance | {{FC_NAME}}</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+:root{--b:#0053e2;--bh:#0044c9;--bl:#e6eeff;--sp:#ffc220;--sd:#995213;--g:#2a8703;--gl:#e8f5e2;--r:#ea1100;--rl:#fdecea;--g10:#f5f5f5;--g50:#cccccc;--g1:#999;--g6:#333}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif;background:var(--g10);color:var(--g6);min-height:100vh}
+.skip{position:absolute;left:-9999px;top:0;background:var(--b);color:#fff;padding:8px 16px;z-index:9999;font-size:13px;border-radius:0 0 4px 0}.skip:focus{left:0}
+.hdr{background:var(--b);color:#fff;padding:0 28px;height:64px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 10px rgba(0,0,0,.22);position:sticky;top:0;z-index:50}
+.hl{display:flex;align-items:center;gap:14px}.sd{width:38px;height:38px;background:var(--sp);border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:900;color:#000;flex-shrink:0}
+.ht{font-size:19px;font-weight:800;letter-spacing:-.3px}.hs{font-size:12px;opacity:.78;margin-top:1px}
+.hb{background:var(--sp);color:#000;font-size:11px;font-weight:800;padding:4px 12px;border-radius:20px;letter-spacing:.6px;white-space:nowrap}
+.wn{background:#fff;border-bottom:2px solid var(--bl);padding:0 28px;display:flex;align-items:center;gap:2px;overflow-x:auto}
+.wt{padding:13px 18px;font-size:13px;font-weight:700;color:var(--g1);cursor:pointer;border:none;background:none;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap;transition:all .15s;border-radius:4px 4px 0 0}
+.wt:hover{color:var(--b);background:var(--bl)}.wt:focus{outline:3px solid var(--sp);outline-offset:-1px}.wt.a{color:var(--b);border-bottom-color:var(--b);background:var(--bl)}.wt.la{margin-left:auto}
+main{max-width:1440px;margin:0 auto;padding:24px 20px 40px}
+.sl{font-size:10.5px;font-weight:800;letter-spacing:1.4px;color:var(--g1);text-transform:uppercase;margin-bottom:14px}
+.kr{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:24px}
+.kc{background:#fff;border-radius:10px;padding:18px 20px;box-shadow:0 1px 4px rgba(0,0,0,.07);border-left:4px solid var(--b);position:relative;overflow:hidden}
+.kc.sp{border-left-color:var(--sp)}.kc.gr{border-left-color:var(--g)}.kc.rd{border-left-color:var(--r)}.kc.cy{border-left-color:#00b4d8}
+.kl{font-size:11px;font-weight:700;color:var(--g1);text-transform:uppercase;letter-spacing:.6px;margin-bottom:6px}.kv{font-size:32px;font-weight:900;line-height:1}.ks{font-size:11px;color:var(--g1);margin-top:5px}.ki{position:absolute;top:12px;right:12px;font-size:22px;opacity:.1}
+.ig{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:26px}@media(max-width:700px){.ig{grid-template-columns:1fr}}
+.ic{border-radius:10px;padding:16px 20px;border-left:5px solid}.ic.st{background:var(--gl);border-color:var(--g)}.ic.wa{background:var(--rl);border-color:var(--r)}.ic.in{background:var(--bl);border-color:var(--b)}.ic.wn2{background:#fff8e1;border-color:var(--sp)}
+.ih{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.9px;margin-bottom:7px}.ic.st .ih{color:var(--g)}.ic.wa .ih{color:var(--r)}.ic.in .ih{color:var(--b)}.ic.wn2 .ih{color:var(--sd)}
+.it{font-size:13px;line-height:1.55}.il{list-style:none;margin-top:5px}.il li{padding:3px 0;font-size:13px;line-height:1.4}.il li::before{content:"-> ";font-weight:700}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:22px}.cg.f{grid-template-columns:1fr}@media(max-width:860px){.cg{grid-template-columns:1fr}}
+.cc{background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07)}.ct{font-size:14px;font-weight:800;margin-bottom:3px}.cd{font-size:12px;color:var(--g1);margin-bottom:14px;line-height:1.4}.cw{position:relative}
+.tc{background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:22px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}th{background:var(--b);color:#fff;padding:10px 13px;text-align:left;font-size:11.5px;font-weight:700;letter-spacing:.3px;white-space:nowrap}
+th:first-child{border-radius:6px 0 0 0}th:last-child{border-radius:0 6px 0 0}td{padding:9px 13px;border-bottom:1px solid var(--g10);vertical-align:middle}tr:last-child td{border-bottom:none}
+tr:nth-child(even) td{background:#fafafa}tr:hover td{background:var(--bl)}
+.ch{display:inline-block;padding:2px 10px;border-radius:20px;font-size:12px;font-weight:700}.ch.hi{background:var(--gl);color:var(--g)}.ch.mi{background:#fff8e1;color:#6b4900}.ch.lo{background:var(--rl);color:var(--r)}.ch.na{background:var(--g10);color:var(--g1)}
+.tu{color:var(--g);font-weight:800}.td2{color:var(--r);font-weight:800}.tf{color:var(--g1)}
+.wp{background:var(--bl);color:var(--b);font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px}
+.fr{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:16px;align-items:center}.frl{font-size:12px;font-weight:700;color:var(--g1)}
+.ab{padding:5px 14px;border-radius:20px;border:2px solid var(--b);background:#fff;color:var(--b);font-size:12px;font-weight:700;cursor:pointer;transition:all .15s}.ab:hover{background:var(--b);color:#fff}.ab.a{background:var(--b);color:#fff}.ab:focus{outline:3px solid var(--sp);outline-offset:2px}
+footer{background:var(--b);color:rgba(255,255,255,.7);text-align:center;font-size:12px;padding:18px;margin-top:16px}
+.goal-legend{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;align-items:center;padding:12px 16px;background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.07)}
+.goal-pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:4px 12px;border-radius:20px;border:2px dashed var(--sd);background:#fff8e1;color:var(--sd)}
+.goal-pill .gval{font-weight:800;font-size:13px}
+.goal-dot{width:8px;height:8px;border-radius:50%;background:var(--sd);display:inline-block}
+.pct-chip{display:inline-block;padding:2px 9px;border-radius:20px;font-size:11px;font-weight:700}
+.pct-chip.ov{background:var(--gl);color:var(--g)}.pct-chip.cl{background:#e6eeff;color:#0053e2}.pct-chip.un{background:var(--rl);color:var(--r)}.pct-chip.na{background:var(--g10);color:var(--g1)}
+.trend-note{font-size:11px;color:var(--g1);font-style:italic;margin-top:4px}
+.sc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:18px;margin-bottom:22px}
+/* ── Associate Drill-Down Modal ─────────────────────── */
+.am-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:1000;align-items:center;justify-content:center;padding:20px}
+.am-overlay.open{display:flex}
+.am-modal{background:#fff;border-radius:14px;box-shadow:0 8px 40px rgba(0,0,0,.28);max-width:760px;width:100%;max-height:90vh;overflow:hidden;display:flex;flex-direction:column}
+.am-hdr{background:var(--b);color:#fff;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-shrink:0}
+.am-title{font-size:16px;font-weight:800;letter-spacing:-.2px}
+.am-sub{font-size:12px;opacity:.82;margin-top:2px}
+.am-close{background:rgba(255,255,255,.15);border:none;color:#fff;width:32px;height:32px;border-radius:50%;font-size:18px;cursor:pointer;display:grid;place-items:center;flex-shrink:0;transition:background .15s}
+.am-close:hover{background:rgba(255,255,255,.3)}
+.am-close:focus{outline:3px solid var(--sp);outline-offset:2px}
+.am-body{padding:20px 24px 24px;overflow-y:auto}
+.am-legend{display:flex;gap:18px;margin-bottom:14px;font-size:12px;font-weight:600;align-items:center}
+.am-leg-item{display:flex;align-items:center;gap:6px}
+.am-leg-box{width:14px;height:14px;border-radius:3px}
+.am-leg-box.actual{background:#0053e2}
+.am-leg-box.goal{background:#fff8e1;border:2px dashed #995213}
+.am-cw{position:relative}
+
+/* clickable associate names in table */
+.assoc-link{cursor:pointer;color:var(--b);text-decoration:underline;text-underline-offset:2px;font-weight:700}
+.assoc-link:hover{color:var(--bh)}
+
+
+
+/* -- SC-card lifetime hours mini-track -- */
+.sc-hrs{margin-top:12px;padding-top:10px;border-top:1px solid #f0f0f0}
+.sc-hrs-lbl{font-size:9.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#999;margin-bottom:7px}
+.sc-hrs-row{display:flex;align-items:center;gap:8px;margin-bottom:5px;font-size:11.5px}
+.sc-hrs-name{min-width:90px;font-weight:600;color:#333;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:120px}
+.sc-hrs-val{font-weight:800;color:#0053e2;min-width:42px;text-align:right}
+.sc-hrs-track{flex:1;height:6px;background:#e6eeff;border-radius:4px;overflow:hidden}
+.sc-hrs-fill{height:100%;background:#0053e2;border-radius:4px}
+
+/* -- modal hours summary table -- */
+.am-hrs-section{margin-top:18px;padding-top:14px;border-top:1px solid #f0f0f0}
+.am-hrs-lbl{font-size:10px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#999;margin-bottom:10px}
+.am-hrs-tbl{width:100%;border-collapse:collapse;font-size:12px}
+.am-hrs-tbl th{text-align:left;font-size:10.5px;font-weight:700;color:#999;padding:5px 10px;border-bottom:2px solid #f0f0f0;white-space:nowrap}
+.am-hrs-tbl td{padding:7px 10px;border-bottom:1px solid #fafafa;vertical-align:middle}
+.am-hrs-tbl tr:last-child td{border-bottom:none}
+.am-hrs-tbl tr:hover td{background:#f5f7ff}
+.am-pct.ov{background:#e8f5e2;color:#2a8703;font-weight:700;padding:2px 8px;border-radius:12px;font-size:11px}
+.am-pct.cl{background:#e6eeff;color:#0053e2;font-weight:700;padding:2px 8px;border-radius:12px;font-size:11px}
+.am-pct.un{background:#fdecea;color:#ea1100;font-weight:700;padding:2px 8px;border-radius:12px;font-size:11px}
+.am-pct.na{background:#f5f5f5;color:#999;font-weight:600;padding:2px 8px;border-radius:12px;font-size:11px}
+
+
+/* -- Shift badges -- */
+.shift-badge{display:inline-block;padding:2px 9px;border-radius:12px;font-size:11px;font-weight:800;letter-spacing:.4px;vertical-align:middle}
+.shift-s1{background:#e6eeff;color:#0053e2;border:1px solid #b3c8f8}
+.shift-s4{background:#e8f5e2;color:#2a8703;border:1px solid #a3d48a}
+</style></head><body>
+<a href="#main" class="skip">Skip to main content</a>
+<header class="hdr" role="banner"><div class="hl">
+<div class="sd" aria-hidden="true">&#10022;</div>
+<div><div class="ht">{{FC}} &mdash; New Associate Performance</div>
+<div class="hs">{{FC_NAME}} &bull; Hired After {{HIRE_AFTER}} &bull; {{FISCAL_YEAR}} &bull; Drax Data ({{BQ_PROJECT}})</div></div>
+</div><div class="hb">&#9679; WK -- LIVE</div></header>
+
+<main id="main">
+<section aria-labelledby="kpi-hd"><p class="sl" id="kpi-hd">At a Glance</p><div class="kr">
+<div class="kc"><div class="ki">&#128101;</div><div class="kl">Associates</div><div class="kv" id="kv-a">-</div><div class="ks">New hires in cohort</div></div>
+<div class="kc sp"><div class="ki">&#9889;</div><div class="kl">Avg Productive UPH</div><div class="kv" id="kv-u">-</div><div class="ks">Weighted vol / prod hrs</div></div>
+<div class="kc gr"><div class="ki">&#128230;</div><div class="kl">Total Volume</div><div class="kv" id="kv-v">-</div><div class="ks">Units produced</div></div>
+<div class="kc cy"><div class="ki">&#8987;</div><div class="kl">Prod. Hours</div><div class="kv" id="kv-h">-</div><div class="ks">Hrs in productive depts</div></div>
+<div class="kc rd"><div class="ki">&#9203;</div><div class="kl">Idle Rate</div><div class="kv" id="kv-i">-</div><div class="ks">Idle / total prod hrs</div></div>
+</div></section>
+<section aria-labelledby="ins-hd"><p class="sl" id="ins-hd">Executive Insights</p><div class="ig" id="ibox"></div></section>
+<section aria-labelledby="goals-hd">
+  <p class="sl" id="goals-hd" style="font-size:12px;letter-spacing:1.8px">Performance by SC Code</p>
+  <div class="goal-legend" id="goal-legend" role="list" aria-label="TPA UPH Goals by Department"></div>
+  <p class="sl" style="margin-bottom:10px">Performance by SC Code &mdash; <span style="font-weight:400;font-size:10px">one card per department with goal line &amp; trendlines &bull; responds to week / associate filter</span></p>
+  <div id="sc-grid" class="sc-grid" role="list" aria-label="Per SC code performance charts"></div>
+</section>
+<section aria-labelledby="t1-hd"><p class="sl" id="t1-hd">Associate Performance Summary</p>
+<div class="fr"><span class="frl">Filter associate:</span><span id="af"></span></div>
+<div class="tc"><table aria-label="Associate performance by Walmart Week"><thead><tr>
+<th scope="col">Associate</th><th scope="col">ID</th><th scope="col">Hired</th><th scope="col">Shift</th>
+<th scope="col">Wk4 UPH</th><th scope="col">Wk5 UPH</th><th scope="col">Wk6 UPH</th><th scope="col">Wk7 UPH</th><th scope="col">Wk8 UPH</th>
+<th scope="col">Wk4 Vol</th><th scope="col">Wk5 Vol</th><th scope="col">Wk6 Vol</th><th scope="col">Wk7 Vol</th><th scope="col">Wk8 Vol</th>
+<th scope="col">Trend</th><th scope="col">Total Vol</th><th scope="col">% of Goal</th><th scope="col">Idle %</th>
+</tr></thead><tbody id="tb1"></tbody></table></div></section>
+<section aria-labelledby="t2-hd"><p class="sl" id="t2-hd">Department Detail</p>
+<div class="tc"><table aria-label="Department level detail"><thead><tr>
+<th scope="col">Associate</th><th scope="col">Week</th><th scope="col">Department</th><th scope="col">Super Dept</th><th scope="col">Hours</th><th scope="col">Idle Hrs</th><th scope="col">Volume</th><th scope="col">UPH</th>
+</tr></thead><tbody id="tb2"></tbody></table></div></section>
+</main>
+
+<!-- Associate Drill-Down Modal -->
+<div class="am-overlay" id="am-overlay" role="dialog" aria-modal="true" aria-labelledby="am-title" onclick="if(event.target===this)closeAssocModal()">
+  <div class="am-modal">
+    <div class="am-hdr">
+      <div>
+        <div class="am-title" id="am-title">Associate Performance</div>
+        <div class="am-sub" id="am-sub">UPH vs Goal by SC Code &mdash; all weeks combined</div>
+      </div>
+      <button class="am-close" onclick="closeAssocModal()" aria-label="Close">&#x2715;</button>
+    </div>
+    <div class="am-body">
+      <div class="am-legend">
+        <div class="am-leg-item"><div class="am-leg-box actual"></div> Actual UPH</div>
+        <div class="am-leg-item"><div class="am-leg-box goal"></div> Goal UPH</div>
+      </div>
+      <div class="am-cw" style="height:340px"><canvas id="am-chart" role="img" aria-label="UPH vs Goal by SC Code"></canvas></div>
+    </div>
+  </div>
+</div>
+<footer>TPA New Associate Performance &bull; wmt-drax-prod.DRAX_VM &bull; Hire cutoff Jan 30, 2026 &bull; Wk 8 began Mar 21, 2026 &bull; Generated Mar 22, 2026</footer>
+<script>
+const RAW=[];
+const DEPT_GOALS={"Multi-Picking (Library Picking)":105,"Sortable Multi-Packing":115,"Sortable Singles-Packing":55,"Singles - Picking":190,"Full-Pallet Picking":7,"PIT Picking - SIOC":77,"PIT Picking - Multis":77,"Machine Picking":10,"Receiving":3000,"Slotting":38,"Hauling":1,"Pallet Putaway":15,"Support (Receive)":1,"Pallet Receive":38,"Support (Stocking)":38,"Each Putaway":15,"Full-Pull":10,"Pallet Loader (Non-Conveyable)":600,"Support":1,"Pallet Replen":7};
+const GOAL_CLRS=['#ffc220','#ffa500','#ff7f50','#ff6347','#daa520','#b8860b','#f0e68c','#ffe4b5'];
+
+// ── linear regression ──
+function linReg(xs,ys){const n=xs.length;if(n<2)return null;const paired=xs.map((x,i)=>[x,ys[i]]).filter(p=>p[1]!==null&&p[1]!==undefined);if(paired.length<2)return null;const sx=paired.reduce((s,p)=>s+p[0],0),sy=paired.reduce((s,p)=>s+p[1],0),sxy=paired.reduce((s,p)=>s+p[0]*p[1],0),sx2=paired.reduce((s,p)=>s+p[0]*p[0],0),pn=paired.length;const m=(pn*sxy-sx*sy)/(pn*sx2-sx*sx);const b=(sy-m*sx)/pn;return{m,b,predict:x=>m*x+b}}
+
+// ── blended goal for an associate’s rows ──
+function blendedGoal(rows){const prod=rows.filter(isProd);if(!prod.length)return null;let wh=0,wt=0;prod.forEach(r=>{const g=DEPT_GOALS[r.DEPARTMENT];if(g){wh+=g*(+r.HOURS);wt+=(+r.HOURS)}});return wt>0?wh/wt:null}
+
+// ── pct-of-goal chip ──
+function pctChip(pct){if(pct===null)return'<span class="pct-chip na">N/A</span>';const p=Math.round(pct);if(p>=100)return'<span class="pct-chip ov">'+p+'%</span>';if(p>=80)return'<span class="pct-chip cl">'+p+'%</span>';return'<span class="pct-chip un">'+p+'%</span>'}
+const WKS=[];
+const CLR=['#0053e2','#ffc220','#2a8703','#ea1100','#00b4d8','#9b5de5','#f77f00','#118ab2','#ef476f'];
+// Shift assignments from DRAX_VM.EVENTS_ASSOCIATE (FC_ID='TPA')
+const SHIFT_MAP={};
+function getShift(name){
+  const row=RAW.find(r=>r.NAME===name);
+  return row?SHIFT_MAP[row.DEFAULT_ID]||null:null;
+}
+function shiftBadge(shift){
+  if(!shift)return '';
+  const cls=shift==='S1'?'shift-s1':'shift-s4';
+  return '<span class="shift-badge '+cls+'">'+shift+'</span>';
+}
+
+let sW=null,sA=null,CH={};
+const isProd=r=>r.UPH!==null&&r.VOLUME!==null&&+r.VOLUME>0&&+r.HOURS>0;
+function names(){return[...new Set(RAW.map(r=>r.NAME))].sort()}
+function view(){let d=RAW;if(sW)d=d.filter(r=>+r.WM_WEEK_NBR===sW);if(sA)d=d.filter(r=>r.NAME===sA);return d}
+function wUph(rows){const p=rows.filter(isProd);const v=p.reduce((s,r)=>s+ +r.VOLUME,0);const h=p.reduce((s,r)=>s+ +r.HOURS,0);return h>0?v/h:null}
+function idlePct(rows){const p=rows.filter(r=>+r.HOURS>0);const h=p.reduce((s,r)=>s+ +r.HOURS,0);const i=p.reduce((s,r)=>s+ +(r.IDLE_HOURS||0),0);return h>0?i/h*100:0}
+function set(id,v){document.getElementById(id).textContent=v}
+function kpi(){const d=view();const as=[...new Set(d.map(r=>r.NAME))];const u=wUph(d);const v=d.filter(isProd).reduce((s,r)=>s+ +r.VOLUME,0);const h=d.filter(isProd).reduce((s,r)=>s+ +r.HOURS,0);const ip=idlePct(d.filter(isProd));set("kv-a",as.length);set("kv-u",u?u.toFixed(1):"—");set("kv-v",v>=1000?(v/1000).toFixed(1)+"k":Math.round(v));set("kv-h",h.toFixed(0)+"h");set("kv-i",ip.toFixed(1)+"%")}
+function chip(v){if(!v)return'<span class="ch na">—</span>';if(+v>=90)return'<span class="ch hi">'+( +v).toFixed(0)+'</span>';if(+v>=60)return'<span class="ch mi">'+( +v).toFixed(0)+'</span>';return'<span class="ch lo">'+( +v).toFixed(0)+'</span>'}
+function ichip(v){if(v>20)return'<span class="ch lo">'+v.toFixed(1)+'%</span>';if(v>10)return'<span class="ch mi">'+v.toFixed(1)+'%</span>';return'<span class="ch hi">'+v.toFixed(1)+'%</span>'}
+function insights(){const as=names();let stars=[],watch=[];
+as.forEach(a=>{const rows=RAW.filter(r=>r.NAME===a);const wks=WKS.filter(w=>rows.some(r=>+r.WM_WEEK_NBR===w));if(wks.length<2)return;const lt=wks.slice(-2);const u0=wUph(rows.filter(r=>+r.WM_WEEK_NBR===lt[0]));const u1=wUph(rows.filter(r=>+r.WM_WEEK_NBR===lt[1]));if(u0&&u1){const d=(u1-u0)/u0*100;if(d>15)stars.push({a,d,u:u1});if(d<-15)watch.push({a,d,u:u1})}});
+const top=as.map(a=>({a,u:wUph(RAW.filter(r=>r.NAME===a))})).filter(x=>x.u).sort((a,b)=>b.u-a.u)[0];
+const hiI=as.map(a=>({a,i:idlePct(RAW.filter(r=>r.NAME===a&&isProd(r)))})).sort((a,b)=>b.i-a.i)[0];
+const wkU=WKS.map(w=>wUph(RAW.filter(r=>+r.WM_WEEK_NBR===w))).filter(Boolean);
+const trnd=wkU.length>=2?+(wkU[wkU.length-1])- +(wkU[0]):0;
+const tv=RAW.filter(isProd).reduce((s,r)=>s+ +r.VOLUME,0);const avgU=wUph(RAW);
+const box=document.getElementById("ibox");box.innerHTML="";
+[{cls:"st",hd:"&#11088; Star Performers",html:stars.length?"<ul class=il>"+stars.map(s=>"<li>"+s.a+": +"+s.d.toFixed(0)+"% UPH vs prior week ("+s.u.toFixed(1)+" UPH)</li>").join("")+"</ul>":(top?"<p class=it>Top UPH: <strong>"+top.a+"</strong> at "+top.u.toFixed(1)+" UPH — consistently leading the cohort.</p>":"")},
+{cls:"wa",hd:"&#9888; Needs Attention",html:watch.length?"<ul class=il>"+watch.map(w=>"<li>"+w.a+": "+w.d.toFixed(0)+"% UPH vs prior week — coaching opportunity</li>").join("")+"</ul>":(hiI&&hiI.i>15?"<p class=it><strong>"+hiI.a+"</strong> has "+hiI.i.toFixed(1)+"% idle rate — review task assignment.</p>":"<p class=it>All associates within normal idle thresholds &#128079;</p>")},
+{cls:"in",hd:"&#128200; Cohort Trajectory",html:"<p class=it>Cohort UPH started at <strong>"+wkU[0]+"</strong> and is now <strong>"+wkU[wkU.length-1]+"</strong> — a "+(trnd>=0?"positive":"negative")+" trajectory of <strong>"+(trnd>=0?"+":"")+trnd.toFixed(1)+"</strong> UPH across training.</p>"},
+{cls:"wn2",hd:"&#128203; Leadership Takeaway",html:"<p class=it>Cohort of <strong>"+as.length+" new associates</strong> produced <strong>"+Math.round(tv).toLocaleString()+" total units</strong> at <strong>"+(avgU?avgU.toFixed(1):"—")+" avg UPH</strong>. Training investment showing measurable weekly output growth. Continue monitoring idle time and dept rotations.</p>"}
+].forEach(c=>{const el=document.createElement("div");el.className="ic "+c.cls;el.innerHTML="<div class=ih>"+c.hd+"</div>"+c.html;box.appendChild(el)})}
+function table1(){const as=sA?[sA]:names();const base=sW?RAW.filter(r=>+r.WM_WEEK_NBR===sW):RAW;const tb=document.getElementById("tb1");tb.innerHTML="";
+as.forEach(a=>{const rows=base.filter(r=>r.NAME===a);if(!rows.length)return;
+const wu=WKS.map(w=>wUph(rows.filter(r=>+r.WM_WEEK_NBR===w)));
+const wv=WKS.map(w=>rows.filter(r=>+r.WM_WEEK_NBR===w&&isProd(r)).reduce((s,r)=>s+ +r.VOLUME,0)||null);
+const tv=rows.filter(isProd).reduce((s,r)=>s+ +r.VOLUME,0);
+const ip=idlePct(rows.filter(isProd));
+const hi=rows[0].HIRED_DATE?rows[0].HIRED_DATE.split(" ")[0]:"—";
+const valid=wu.filter(Boolean);let tr="<span class=tf>—</span>";
+if(valid.length>=2){const d=valid[valid.length-1]-valid[0];tr=d>0?"<span class=tu>↑ +"+d.toFixed(0)+"</span>":"<span class=td2>↓ "+d.toFixed(0)+"</span>"}
+const row=document.createElement("tr");row.style.cursor="pointer";row.title="Click to view SC code breakdown";row.onclick=function(){showAssocModal(a);};
+row.innerHTML="<td class='assoc-link'>"+a+"</td><td style=font-family:monospace;font-size:11px;color:#999>"+rows[0].DEFAULT_ID+"</td><td style=font-size:12px>"+hi+"</td>"
++"<td style=text-align:center>"+shiftBadge(getShift(a))+"</td>"
++wu.map(u=>"<td>"+chip(u)+"</td>").join("")
++wv.map(v=>v?"<td style=font-size:12px>"+v.toLocaleString()+"</td>":"<td style=color:#ccc>—</td>").join("")
++"<td>"+tr+"</td><td style=font-weight:800>"+Math.round(tv).toLocaleString()+"</td>"+"<td>"+pctChip((()=>{const u=wUph(rows);const g=blendedGoal(rows);return(u&&g)?u/g*100:null})())+"</td>"+"<td>"+ichip(ip)+"</td>";
+tb.appendChild(row)})}
+function table2(){const d=view();const tb=document.getElementById("tb2");tb.innerHTML="";
+d.filter(r=>+(r.HOURS||0)>0.05).sort((a,b)=>a.NAME.localeCompare(b.NAME)||+a.WM_WEEK_NBR-+b.WM_WEEK_NBR).forEach(r=>{
+const iv=+(r.IDLE_HOURS||0);const row=document.createElement("tr");
+row.innerHTML="<td style=font-weight:600;font-size:12px>"+r.NAME+"</td><td><span class=wp>"+r.WM_WEEK_NAME+"</span></td><td style=font-size:12px>"+r.DEPARTMENT+"</td><td style=font-size:12px>"+r.SUPER_DEPARTMENT+"</td><td>"+( +r.HOURS).toFixed(2)+"h</td><td style=color:"+(iv>1?"var(--r)":"inherit")+">"+iv.toFixed(2)+"h</td><td>"+(r.VOLUME?(+r.VOLUME).toLocaleString():"—")+"</td><td>"+chip(r.UPH?+r.UPH:null)+"</td>";
+tb.appendChild(row)})}
+function kill(k){if(CH[k]){CH[k].destroy();delete CH[k]}}
+function buildScCharts(){
+  // Kill previous SC charts
+  Object.keys(CH).filter(k=>k.startsWith('sc_')).forEach(k=>{CH[k].destroy();delete CH[k]});
+  const grid=document.getElementById('sc-grid');
+  grid.innerHTML='';
+  const d=view();
+  const depts=[...new Set(d.filter(isProd).map(r=>r.DEPARTMENT))].filter(dep=>DEPT_GOALS[dep]).sort();
+  if(!depts.length){grid.innerHTML='<p style="color:var(--g1);padding:20px;font-size:13px">No SC code data for current selection.</p>';return;}
+  const as=sA?[sA]:names();
+  const wks=sW?WKS.filter(w=>w===sW):WKS;
+  depts.forEach((dept,di)=>{
+    const goal=DEPT_GOALS[dept];
+    const safe=dept.replace(/[^a-z0-9]/gi,'_');
+    const cid='sc_'+safe;
+    const card=document.createElement('div');
+    card.className='cc';card.setAttribute('role','listitem');
+    card.innerHTML='<div class="ct">'+dept+'</div><div class="cd">TPA Goal: <strong>'+goal+' UPH</strong> &mdash; Amber dashed line = goal</div><div class="cw" style="height:230px"><canvas id="'+cid+'" role="img" aria-label="'+dept+' UPH bar chart"></canvas></div>';
+    grid.appendChild(card);
+    // associate bar datasets
+    const ds=as.map((a,i)=>{
+      const data=wks.map(w=>wUph(RAW.filter(r=>r.NAME===a&&+r.WM_WEEK_NBR===w&&r.DEPARTMENT===dept)));
+      return{
+        label:a.split(' ')[0]+' '+a.split(' ').slice(-1)[0],
+        data,
+        backgroundColor:CLR[i%CLR.length]+'bb',
+        borderColor:CLR[i%CLR.length],
+        borderWidth:1,
+        borderRadius:3,
+        spanGaps:true
+      };
+    });
+    // goal reference line overlay (mixed chart: line on top of bars)
+    const gl={
+      type:'line',
+      label:'Goal ('+goal+')',
+      data:wks.map(()=>goal),
+      borderColor:'#995213',
+      backgroundColor:'transparent',
+      borderWidth:2,
+      borderDash:[4,3],
+      pointRadius:0,
+      tension:0,
+      fill:false,
+      order:0
+    };
+    CH[cid]=new Chart(document.getElementById(cid),{type:'bar',
+      data:{labels:wks.map(w=>'Week '+w),datasets:[...ds,gl]},
+      options:{responsive:true,maintainAspectRatio:false,
+        plugins:{legend:{position:'bottom',labels:{font:{size:10},boxWidth:10,padding:6,
+          filter:item=>item.text!=='',
+          generateLabels:chart=>{
+            const dflt=Chart.defaults.plugins.legend.labels.generateLabels(chart);
+            return dflt.map(item=>{
+              if(item.text.startsWith('Goal')){
+                item.lineDash=[4,3];
+                item.strokeStyle='#995213';
+                item.fillStyle='transparent';
+                item.lineWidth=2;
+                item.pointStyle='line';
+              }
+              return item;
+            });
+          }
+        }}},
+        scales:{y:{beginAtZero:true,title:{display:true,text:'UPH',font:{size:10}},grid:{color:'#f0f0f0'}},
+                 x:{grid:{display:false},ticks:{font:{size:10}}}}}});
+
+    // -- Lifetime hours mini-track (uses ALL raw data, never filtered by week) --
+    const assocHrs = as
+      .map(a => ({name:a, hrs:RAW.filter(r=>r.NAME===a&&r.DEPARTMENT===dept).reduce((s,r)=>s+(+r.HOURS),0)}))
+      .filter(x=>x.hrs>0)
+      .sort((a,b)=>b.hrs-a.hrs);
+    if(assocHrs.length){
+      const maxHrs = assocHrs[0].hrs;
+      const hrsDiv = document.createElement('div');
+      hrsDiv.className='sc-hrs';
+      hrsDiv.innerHTML='<div class="sc-hrs-lbl">Lifetime Hours in this SC Code</div>';
+      assocHrs.forEach(({name,hrs})=>{
+        const short=name.split(' ')[0]+' '+name.split(' ').slice(-1)[0];
+        const pct=(hrs/maxHrs*100).toFixed(1);
+        const row=document.createElement('div');
+        row.className='sc-hrs-row';
+        row.innerHTML='<span class="sc-hrs-name" title="'+name+'">'+short+'</span> '+shiftBadge(getShift(name))
+          +'<span class="sc-hrs-val">'+hrs.toFixed(1)+'h</span>'
+          +'<div class="sc-hrs-track"><div class="sc-hrs-fill" style="width:'+pct+'%"></div></div>';
+        hrsDiv.appendChild(row);
+      });
+      card.appendChild(hrsDiv);
+    }
+  });
+}
+function renderGoalLegend(){
+  const el=document.getElementById("goal-legend");if(!el)return;
+  el.innerHTML="<span style=font-size:12px;font-weight:700;color:#999;margin-right:4px>TPA Goals:</span>";
+  const entries=Object.entries(DEPT_GOALS).filter(([d])=>d.match(/Pick|Pack/));
+  entries.forEach(([dept,goal])=>{
+    const pill=document.createElement("span");
+    pill.className="goal-pill";pill.setAttribute("role","listitem");
+    pill.innerHTML=`<span class=goal-dot></span>${dept.replace(" (Library Picking)","").replace("Sortable ","")} <span class=gval>${goal} UPH</span>`;
+    el.appendChild(pill);
+  });
+}
+function renderFilters(){const el=document.getElementById("af");el.innerHTML="";
+const all=document.createElement("button");all.className="ab"+(sA?"":" a");all.textContent="All";all.setAttribute("aria-pressed",!sA);all.onclick=()=>{sA=null;renderAll()};el.appendChild(all);
+names().forEach(a=>{const b=document.createElement("button");b.className="ab"+(sA===a?" a":"");b.textContent=a.split(" ")[0];const sh=getShift(a);if(sh){const sp=document.createElement("span");sp.className="shift-badge "+(sh==="S1"?"shift-s1":"shift-s4");sp.style.marginLeft="5px";sp.textContent=sh;b.appendChild(sp);}b.setAttribute("aria-label",a);b.setAttribute("aria-pressed",sA===a);b.onclick=()=>{sA=a;renderAll()};el.appendChild(b)})}
+function filterWeek(w){sW=w;document.querySelectorAll(".wt").forEach(btn=>{const active=(w===null&&!btn.textContent.trim().startsWith("Week"))||(w!==null&&btn.textContent.trim().includes("Week "+w));btn.classList.toggle("a",active);btn.setAttribute("aria-pressed",active)});renderAll()}
+function renderAll(){kpi();insights();table1();table2();renderFilters();renderGoalLegend();buildScCharts()}
+window.addEventListener("DOMContentLoaded",renderAll);
+
+let AM_CHART = null;
+function showAssocModal(name) {
+  // All productive rows for this associate across ALL weeks (lifetime)
+  const rows = RAW.filter(r => r.NAME === name && isProd(r));
+  const depts = [...new Set(rows.map(r => r.DEPARTMENT))]
+    .filter(dep => DEPT_GOALS[dep])
+    .sort((a, b) => {
+      const ua = deptUph(rows, a), ub = deptUph(rows, b);
+      return (ub || 0) - (ua || 0);
+    });
+  if (!depts.length) return;
+
+  const actuals  = depts.map(dep => deptUph(rows, dep));
+  const goals    = depts.map(dep => DEPT_GOALS[dep]);
+  const lifetimeHrs = depts.map(dep => deptHrs(rows, dep));
+
+  // Labels include lifetime hours so you can see experience at a glance
+  const labels = depts.map((dep, i) => {
+    const short = dep.length > 26 ? dep.slice(0, 24) + '…' : dep;
+    return short + '  (' + lifetimeHrs[i].toFixed(1) + 'h)';
+  });
+
+  // Update modal header
+  const _shift = getShift(name);
+  document.getElementById('am-title').innerHTML = name
+    + (_shift ? ' &nbsp;' + shiftBadge(_shift) : '');
+  document.getElementById('am-sub').textContent =
+    'UPH vs Goal by SC Code — lifetime hours shown in parentheses';
+
+  // Destroy previous chart
+  if (AM_CHART) { AM_CHART.destroy(); AM_CHART = null; }
+
+  // Dynamic canvas height based on dept count
+  const chartH = Math.max(260, depts.length * 52 + 60);
+  const cw = document.querySelector('.am-cw');
+  cw.style.height = chartH + 'px';
+
+  const ctx = document.getElementById('am-chart');
+  AM_CHART = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [
+        {
+          label: 'Actual UPH',
+          data: actuals,
+          backgroundColor: '#0053e2',
+          borderColor: '#0053e2',
+          borderWidth: 0,
+          borderRadius: 3,
+        },
+        {
+          label: 'Goal UPH',
+          data: goals,
+          backgroundColor: '#fff8e1',
+          borderColor: '#995213',
+          borderWidth: 2,
+          borderDash: [4, 3],
+          borderRadius: 3,
+          type: 'bar',
+        }
+      ]
+    },
+    options: {
+      indexAxis: 'y',
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          callbacks: {
+            title: items => {
+              // Show full dept name in tooltip (strip the hours suffix)
+              return depts[items[0].dataIndex];
+            },
+            label: item => {
+              const v = item.parsed.x;
+              const h = lifetimeHrs[item.dataIndex];
+              const suffix = item.datasetIndex === 0
+                ? ' | Lifetime: ' + h.toFixed(1) + 'h'
+                : '';
+              return ' ' + item.dataset.label + ': ' + (v == null ? '—' : v.toFixed(1)) + suffix;
+            }
+          }
+        }
+      },
+      scales: {
+        x: {
+          beginAtZero: true,
+          title: { display: true, text: 'UPH', font: { size: 12, weight: 'bold' } },
+          grid: { color: '#f0f0f0' },
+          ticks: { font: { size: 11 } }
+        },
+        y: {
+          grid: { display: false },
+          ticks: { font: { size: 11 } }
+        }
+      }
+    }
+  });
+
+  // -- Hours summary table below chart --
+  // Remove any existing table first
+  const existingTbl = document.querySelector('.am-hrs-section');
+  if (existingTbl) existingTbl.remove();
+
+  const tblSection = document.createElement('div');
+  tblSection.className = 'am-hrs-section';
+  tblSection.innerHTML = '<div class="am-hrs-lbl">SC Code Breakdown — Lifetime Hours &amp; Goal Attainment</div>'
+    + '<table class="am-hrs-tbl"><thead><tr>'
+    + '<th>SC Code / Department</th><th>Lifetime Hrs</th><th>Actual UPH</th><th>Goal UPH</th><th>% of Goal</th>'
+    + '</tr></thead><tbody id="am-hrs-tbody"></tbody></table>';
+  document.querySelector('.am-body').appendChild(tblSection);
+
+  const tbody = document.getElementById('am-hrs-tbody');
+  depts.forEach((dep, i) => {
+    const uph  = actuals[i];
+    const goal = goals[i];
+    const hrs  = lifetimeHrs[i];
+    const pct  = (uph != null && goal) ? (uph / goal * 100) : null;
+    const pctCls = pct == null ? 'na' : pct >= 100 ? 'ov' : pct >= 85 ? 'cl' : 'un';
+    const pctTxt = pct == null ? 'N/A' : pct.toFixed(0) + '%';
+    const tr = document.createElement('tr');
+    tr.innerHTML = '<td style="font-weight:600">' + dep + '</td>'
+      + '<td style="font-weight:800;color:#0053e2">' + hrs.toFixed(1) + 'h</td>'
+      + '<td>' + (uph != null ? uph.toFixed(1) : '—') + '</td>'
+      + '<td>' + goal + '</td>'
+      + '<td><span class="am-pct ' + pctCls + '">' + pctTxt + '</span></td>';
+    tbody.appendChild(tr);
+  });
+
+  // Open overlay
+  const ov = document.getElementById('am-overlay');
+  ov.classList.add('open');
+  document.body.style.overflow = 'hidden';
+
+  // Trap focus on close button
+  setTimeout(() => document.querySelector('.am-close').focus(), 50);
+}
+
+function closeAssocModal() {
+  document.getElementById('am-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+  const tbl = document.querySelector('.am-hrs-section');
+  if (tbl) tbl.remove();
+}
+
+// Helper: weighted UPH for a specific dept
+function deptUph(rows, dept) {
+  const dr = rows.filter(r => r.DEPARTMENT === dept);
+  const h = dr.reduce((s, r) => s + +r.HOURS, 0);
+  const v = dr.reduce((s, r) => s + +r.VOLUME, 0);
+  return h > 0 ? v / h : null;
+}
+
+// Helper: total hours in a specific dept
+function deptHrs(rows, dept) {
+  return rows.filter(r => r.DEPARTMENT === dept).reduce((s, r) => s + +r.HOURS, 0);
+}
+
+// ESC key closes modal
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeAssocModal();
+});
+</script></body></html>

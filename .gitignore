@@ -26,3 +26,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+# BQ cache files — contain associate PII (names, IDs)
+*_cache.json

@@ -1,20 +1,20 @@
-2026-03-24 12:42:15  INFO     ============================================================
-2026-03-24 12:42:15  INFO     TPA New Associate Dashboard  --  Weekly Refresh
-2026-03-24 12:42:15  INFO     Run date: 2026-03-24
-2026-03-24 12:42:15  INFO     ============================================================
-2026-03-24 12:42:15  INFO     BQ query: associate performance
-2026-03-24 12:42:26  INFO       122 rows returned
-2026-03-24 12:42:26  INFO     BQ query: shift assignments
-2026-03-24 12:42:36  INFO       14 rows returned
-2026-03-24 12:42:36  INFO     Cached: tpa_new_assoc_perf_cache.json, tpa_new_assoc_shift_cache.json
-2026-03-24 12:42:36  INFO     Loaded tpa_new_associate_dashboard.html (72,909 chars)
-2026-03-24 12:42:36  INFO     Injected const RAW
-2026-03-24 12:42:36  INFO       Weeks: [4, 5, 6, 7, 8] | Badge: WK 8 LIVE
-2026-03-24 12:42:36  INFO     Injected const WKS + WK badge
-2026-03-24 12:42:36  INFO       Shift map updated for 14 associates
-2026-03-24 12:42:36  INFO     Injected SHIFT_MAP
-2026-03-24 12:42:36  INFO     Saved tpa_new_associate_dashboard.html (78.4 KB)
-2026-03-24 12:42:36  WARNING  Archive skipped (network unreachable?): [WinError 161] The specified path is invalid: '\\\\\\\\'
-2026-03-24 12:42:36  INFO     ============================================================
-2026-03-24 12:42:36  INFO     Refresh complete!
-2026-03-24 12:42:36  INFO     ============================================================
+2026-03-29 08:01:48  INFO     ============================================================
+2026-03-29 08:01:48  INFO     TPA New Associate Dashboard  --  Weekly Refresh
+2026-03-29 08:01:48  INFO     Run date: 2026-03-29
+2026-03-29 08:01:48  INFO     ============================================================
+2026-03-29 08:01:48  INFO     BQ query: associate performance
+2026-03-29 08:02:02  INFO       169 rows returned
+2026-03-29 08:02:02  INFO     BQ query: shift assignments
+2026-03-29 08:02:10  INFO       19 rows returned
+2026-03-29 08:02:10  INFO     Cached: tpa_new_assoc_perf_cache.json, tpa_new_assoc_shift_cache.json
+2026-03-29 08:02:10  INFO     Loaded tpa_new_associate_dashboard.html (79,623 chars)
+2026-03-29 08:02:10  INFO     Injected const RAW
+2026-03-29 08:02:10  INFO       Weeks: [4, 5, 6, 7, 8, 9] | Badge: WK 9 LIVE
+2026-03-29 08:02:10  INFO     Injected const WKS + WK badge
+2026-03-29 08:02:10  INFO       Shift map updated for 19 associates
+2026-03-29 08:02:10  INFO     Injected SHIFT_MAP
+2026-03-29 08:02:10  INFO     Saved tpa_new_associate_dashboard.html (95.2 KB)
+2026-03-29 08:02:10  WARNING  Archive skipped (network unreachable?): [WinError 161] The specified path is invalid: '\\\\\\\\'
+2026-03-29 08:02:10  INFO     ============================================================
+2026-03-29 08:02:10  INFO     Refresh complete!
+2026-03-29 08:02:10  INFO     ============================================================
